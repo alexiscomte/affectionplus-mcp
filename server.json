@@ -2,9 +2,29 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "net.capit/affectionplus",
   "title": "AffectionPlus.com",
-  "description": "AffectionPlus.com : messagerie, forum, chat, annonces, personnalité et Jeanne, avec votre compte.",
-  "version": "1.0.0",
-  "repository": {"url": "https://github.com/alexiscomte/affectionplus-mcp", "source": "github"},
+  "description": "AffectionPlus.com & Affection.org: messaging, forums, live chat, dating profiles, tests & Jeanne.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/alexiscomte/affectionplus-mcp",
+    "source": "github"
+  },
   "websiteUrl": "https://www.affectionplus.com",
-  "remotes": [{ "type": "streamable-http", "url": "https://mcp.capit.net/mcp" }]
+  "icons": [
+    {
+      "src": "https://images.affectionplus.com/assets/img/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://images.affectionplus.com/assets/img/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.capit.net/mcp"
+    }
+  ]
 }

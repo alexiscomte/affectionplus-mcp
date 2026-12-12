@@ -1,2 +1,10 @@
-{ "name": "affectionplus", "version": "1.0.0", "description": "AffectionPlus.com / Affection.org : messagerie, forum, chat, annonces, personnalité, Jeanne.",
-  "mcpServers": { "affectionplus": { "httpUrl": "https://mcp.capit.net/mcp" } } }
+{
+  "name": "affectionplus",
+  "version": "1.0.1",
+  "description": "AffectionPlus.com & Affection.org: messaging, forums, live chat, dating profiles, personality tests, and Jeanne.",
+  "mcpServers": {
+    "affectionplus": {
+      "httpUrl": "https://mcp.capit.net/mcp"
+    }
+  }
+}
