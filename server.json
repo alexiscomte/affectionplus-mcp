@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.capit/affectionplus",
+  "title": "AffectionPlus.com",
+  "description": "AffectionPlus.com et Affection.org : messagerie, forum, chat, annonces, tests de personnalité et compatibilités, avec Jeanne, l'assistante du site. Connexion avec votre compte existant.",
+  "version": "1.0.0",
+  "repository": {"url": "https://github.com/alexiscomte/affectionplus-mcp", "source": "github"},
+  "websiteUrl": "https://www.affectionplus.com",
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.capit.net/mcp" }]
+}

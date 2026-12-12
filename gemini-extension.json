@@ -1,0 +1,2 @@
+{ "name": "affectionplus", "version": "1.0.0", "description": "AffectionPlus.com / Affection.org : messagerie, forum, chat, annonces, personnalité, Jeanne.",
+  "mcpServers": { "affectionplus": { "httpUrl": "https://mcp.capit.net/mcp" } } }
